@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --color-darkBlue: hsl(217, 28%, 15%);
+    --color-darkBlue1: hsl(218, 28%, 13%);
+    --color-darkBlue2: hsl(216, 53%, 9%);
+    --color-darkBlue3: hsl(219, 30%, 18%);
+    --color-accentCyan: hsl(176, 68%, 64%);
+    --color-accentBlue: hsl(198, 60%, 50%);
+    --color-lightRed: hsl(0, 100%, 63%);
+
+    --font-sans: 'Raleway', sans-serif;
+    --font-opensans: 'Open Sans', sans-serif;
+}
+
+@utility bg-logo-dark-mode {
+    background-image: url('../public/images/logo-dark-mode.svg');
+}
+
+@utility bg-logo-light-mode {
+    background-image: url('../public/images/logo-light-mode.svg');
+}
+
+@utility bg-curvy-dark-mode {
+    background-image: url('../public/images/bg-curvy-dark-mode.svg');
+}
+
+@utility bg-curvy-light-mode {
+    background-image: url('../public/images/bg-curvy-light-mode.svg');
+}
+
+.ficon:hover {
+    filter: invert(80%) sepia(37%) saturate(7048%) hue-rotate(132deg)
+        brightness(105%) contrast(104%);
+}
